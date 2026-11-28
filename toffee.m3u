@@ -8,19 +8,17 @@ https://tvsen6.aynaott.com/ZeeBangla/tracks-v1a1/mono.ts.m3u8
 ----------------------------------- Bangla Chaneel----------------
 ------------------------------------              -----------------
 #EXTINF:-1  tvg-logo="https://i.postimg.cc/05n5rRv6/logo0.jpg",Raisan Tv
-#https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-https://toffee-proxy.usergamil15.workers.dev/toffee_movie/index.m3u8
+https://dish.porosh.com.bd/hls/jalshabangla.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BTV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1784629853305.png" group-title="Entertainment",BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
 #EXTINF:-1,tv-logo="https://i.imgur.com/hiXQiMa.jpg" group-title="PRO✅",Khusboo Bangla😁
 https://cdn-4.pishow.tv/live/1473/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="T-Sports" group-title="Sports",T-Sports
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sboxcast
+http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb0BlySbJ3Jd0avPgybx5PU_XT9qnQqwOxWZ9L06MITg&s=10",TSports HD
-http://116.204.149.16/T_SportsFHD/index.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb0BlySbJ3Jd0avPgybx5PU_XT9qnQqwOxWZ9L06MITg&s=10",TSports HD 01
-https://server1.ziboplay.co/T-SPORRTS-HD/tracks-v1a1/mono.m3u8?token=AKASH
+https://tinyurl.com/34zntn97
+
 #EXTINF:-1 group-title="Sports" tvg-logo="https://s3.aynaott.com/storage/64fb82ecdef7d8b182c944c639c4f8b7",Star Sports 1 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/05.m3u8
 
