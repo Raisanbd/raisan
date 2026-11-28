@@ -12,8 +12,7 @@ https://dish.porosh.com.bd/hls/jalshabangla.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BTV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1784629853305.png" group-title="Entertainment",BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
-#EXTINF:-1,tv-logo="https://i.imgur.com/hiXQiMa.jpg" group-title="PRO✅",Khusboo Bangla😁
-https://cdn-4.pishow.tv/live/1473/master.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="T-Sports" group-title="Sports",T-Sports
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb0BlySbJ3Jd0avPgybx5PU_XT9qnQqwOxWZ9L06MITg&s=10",TSports HD
